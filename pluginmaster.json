@@ -25,7 +25,7 @@
     "Author": "Lizvik",
     "Name": "IINACT_CN",
     "InternalName": "IINACT_CN",
-    "AssemblyVersion": "2.10.3.13",
+    "AssemblyVersion": "2.10.4.0",
     "Description": "在现代 .NET 环境中运行 FFXIV_ACT_Plugin 的战斗解析插件，集成了深度修改的 Overlay Plugin。",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/lizvik/IINACT_CN",
@@ -39,8 +39,8 @@
     "IconUrl": "https://raw.githubusercontent.com/tinnate/IINACT_CN/master/images/icon.png",
     "Punchline": "适用于国服的战斗解析插件。",
     "IsHide": "False",
-    "DownloadLinkInstall": "https://github.com/lizvik/IINACT_CN/releases/download/v2.10.3.13/IINACT_CN.zip",
-    "DownloadLinkUpdate": "https://github.com/lizvik/IINACT_CN/releases/download/v2.10.3.13/IINACT_CN.zip"
+    "DownloadLinkInstall": "https://github.com/lizvik/IINACT_CN/releases/download/v2.10.4.0/IINACT_CN.zip",
+    "DownloadLinkUpdate": "https://github.com/lizvik/IINACT_CN/releases/download/v2.10.4.0/IINACT_CN.zip"
   },
   {
     "Author": "Lizvik",
